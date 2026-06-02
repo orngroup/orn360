@@ -1777,6 +1777,42 @@ body{background:#0D1B2A;min-height:100vh;padding:24px 20px 48px;color:#1a1a1a}
             <span style="font-size:7.5px;font-weight:600;padding:2px 8px;border-radius:99px;background:#F1F5F9;color:#334155;border:1px solid #CBD5E1">🗺️ Incoming Tours</span>
             <span style="font-size:7.5px;font-weight:600;padding:2px 8px;border-radius:99px;background:#F1F5F9;color:#334155;border:1px solid #CBD5E1">✅ QC Sign-Off Gates</span>
           </div>
+
+          <!-- UK DMO Central Staff Roles -->
+          <div style="margin-top:14px;border-top:1.5px solid #E5E7EB;padding-top:12px">
+            <div style="font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.1em;color:#888;margin-bottom:10px">Central Functions — UK DMO</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">
+
+              <!-- Administrator -->
+              <div style="background:#F8FAFC;border:1.5px solid #E5E7EB;border-radius:8px;padding:12px">
+                <div style="font-size:7.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:4px">Central Function</div>
+                <div style="font-size:13px;font-weight:800;color:#1a1a1a;margin-bottom:1px">Administrator</div>
+                <div style="font-size:9px;color:#666;margin-bottom:6px">📍 London · 17 Hanover Square</div>
+                <div style="font-size:9px;color:#555;line-height:1.5;margin-bottom:8px">Supports the full UK DMO team — diary management, correspondence, travel logistics, office operations and document filing. Reports to Ajay Kawa (CCO).</div>
+                <div style="display:flex;flex-wrap:wrap;gap:3px;margin-bottom:8px">
+                  <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#EFF6FF;color:#1E40AF;border:1px solid #BFDBFE">Office Management</span>
+                  <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#EFF6FF;color:#1E40AF;border:1px solid #BFDBFE">Diary & Correspondence</span>
+                  <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#EFF6FF;color:#1E40AF;border:1px solid #BFDBFE">Document Filing</span>
+                </div>
+                <button onclick="comm_open360('ukadmin')" style="font-size:8.5px;font-weight:700;padding:4px 12px;border-radius:99px;background:#1A73E8;color:#fff;border:none;cursor:pointer;width:100%;margin-top:2px">View Administrator 360 ↗</button>
+              </div>
+
+              <!-- Contract Processing -->
+              <div style="background:#F8FAFC;border:1.5px solid #E5E7EB;border-radius:8px;padding:12px">
+                <div style="font-size:7.5px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:#888;margin-bottom:4px">Central Function</div>
+                <div style="font-size:13px;font-weight:800;color:#1a1a1a;margin-bottom:1px">Contract Processing</div>
+                <div style="font-size:9px;color:#666;margin-bottom:6px">📍 London / Remote · UK DMO</div>
+                <div style="font-size:9px;color:#555;line-height:1.5;margin-bottom:8px">Processes all hotel and supplier contracts negotiated by the Contracts Managers — loading rates, checking terms, ensuring system accuracy, and coordinating with the India loading team. Reports to Ken Newton (Contracts Manager).</div>
+                <div style="display:flex;flex-wrap:wrap;gap:3px;margin-bottom:8px">
+                  <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#F0FFF4;color:#14532D;border:1px solid #86EFAC">Contract Loading</span>
+                  <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#F0FFF4;color:#14532D;border:1px solid #86EFAC">Rate Verification</span>
+                  <span style="font-size:7.5px;font-weight:600;padding:1px 6px;border-radius:99px;background:#F0FFF4;color:#14532D;border:1px solid #86EFAC">System Accuracy</span>
+                </div>
+                <button onclick="comm_open360('ukcontract')" style="font-size:8.5px;font-weight:700;padding:4px 12px;border-radius:99px;background:#2BAD4E;color:#fff;border:none;cursor:pointer;width:100%;margin-top:2px">View Contract Processing 360 ↗</button>
+              </div>
+
+            </div>
+          </div>
           <div class="dmc-click" style="margin-top:8px">Click to view full DMO profile ↗</div>
         </div>
       </div>
@@ -2590,7 +2626,7 @@ const officeData = {
   },
   ukeurope: {
     office: "Destination Management Office",
-    location: "UK & Europe · Worldwide Contracting",
+    location: "UK & Europe · Commercial and Operations",
     color: "#1A73E8",
     role: "Contracts Managers — Ken Newton & Manish Suchde",
     name: "Ken Newton · Manish Suchde",
@@ -2996,6 +3032,106 @@ document.getElementById("modal360").addEventListener("click", function(e) {
 <script>
 (function(){
 const comm_jdData = {
+  ukadmin: {
+    role: "Administrator — UK DMO",
+    dept: "ORN UK · Central Function · UK & Europe DMO",
+    reports: "Reports to: Ajay Kawa (CCO) · Day-to-day: Ken Newton (Contracts Manager)",
+    overview: "The Administrator is the operational backbone of the UK DMO office at 17 Hanover Square, London. Responsible for keeping the office running smoothly — managing diaries, correspondence, travel logistics, document filing, supplier communications and supporting the full UK DMO team with administrative tasks that enable the Contracts Managers to focus on contracting.",
+    responsibilities: [
+      "Manages diaries, meeting scheduling and travel logistics for the UK DMO team",
+      "Handles all incoming and outgoing correspondence for the London office",
+      "Maintains organised filing system for all contracts, supplier agreements and correspondence",
+      "Supports Ken Newton, Manish Suchde and Clinton Thomas with administrative requirements",
+      "Coordinates with the ORN India team on document transfers and loading confirmations",
+      "Manages the 17 Hanover Square office operations — supplies, maintenance, visitor management",
+      "Prepares meeting packs, agendas and minutes for UK DMO internal and supplier meetings",
+      "Handles expense reporting and petty cash for the London office",
+      "Supports onboarding of new UK DMO team members",
+      "Manages incoming supplier brochures, rate sheets and contract documentation",
+    ],
+    skills: [
+      "Strong administrative and organisational skills",
+      "Excellent written and verbal communication",
+      "Proficiency in Microsoft Office (Word, Excel, Outlook)",
+      "Experience managing executive diaries and travel",
+      "High discretion with confidential supplier and commercial information",
+      "Ability to coordinate across time zones (UK and India)",
+    ],
+    kpis: [
+      "Diary accuracy — zero scheduling conflicts",
+      "Document filing completeness — 100% of contracts filed within 24hrs of receipt",
+      "Expense reporting submitted within 5 working days",
+      "Office operations satisfaction rating from team — 4.0/5+",
+    ],
+    processes: [
+      "Contract document receipt → filing → confirmation to Contracts Manager",
+      "Meeting scheduling → agenda preparation → minutes distribution",
+      "Travel booking → itinerary management → expense reconciliation",
+    ],
+    policies: [
+      "ORN data protection and document confidentiality policy",
+      "Office operations and expense policy",
+      "Supplier communication standards",
+    ],
+    meetings: [
+      "Weekly UK DMO team catch-up (attendee)",
+      "Monthly ORN UK all-hands (attendee)",
+      "Ad-hoc supplier visit coordination",
+    ],
+    color: "#1A73E8",
+  },
+  ukcontract: {
+    role: "Contract Processing — UK DMO",
+    dept: "ORN UK · Central Function · UK & Europe DMO",
+    reports: "Reports to: Ken Newton (Contracts Manager UK & Europe)",
+    overview: "The Contract Processing role is a central function within the UK DMO responsible for translating negotiated hotel and supplier contracts into the ORN booking system. Works closely with the Contracts Managers to ensure all rates, terms, allotments and special conditions are accurately loaded, verified and maintained in the system. Acts as the critical quality control layer between field contracting and the India loading team.",
+    responsibilities: [
+      "Receives finalised hotel and supplier contracts from Ken Newton and Manish Suchde",
+      "Prepares contracts for loading — checking completeness, rate accuracy and term clarity",
+      "Coordinates with the India loading team (Lalitha Krishna's team) on data entry",
+      "Quality checks all loaded rates against original contract documents",
+      "Maintains the UK DMO contract database and loading status tracker",
+      "Flags discrepancies, errors or missing information to the relevant Contracts Manager",
+      "Manages contract renewal calendar and proactively alerts Contracts Managers on upcoming renewals",
+      "Processes contract amendments and rate updates through the full loading cycle",
+      "Produces weekly loading status reports for Ken Newton and Ajay Kawa",
+      "Supports audit requirements — ensures all contracts have complete documentation trail",
+    ],
+    skills: [
+      "Strong data entry accuracy and attention to detail",
+      "Experience with hotel or travel contracting processes",
+      "Knowledge of rate structures, allotments and contract terms",
+      "Proficiency in Excel and booking/loading systems",
+      "Effective communication with remote teams across time zones",
+      "Organised and process-driven with strong follow-through",
+    ],
+    kpis: [
+      "Loading accuracy rate — 99%+ (rates match contract documents)",
+      "Contract loading turnaround — within 5 working days of receipt",
+      "Renewal calendar alerts issued 60 days before expiry — 100%",
+      "Weekly loading status report delivered on time — 100%",
+      "Zero contracts in system without complete documentation trail",
+    ],
+    processes: [
+      "Contract receipt → completeness check → loading brief → India team coordination → QC check → confirmation",
+      "Rate amendment → system update → QC verification → Contracts Manager sign-off",
+      "Renewal alert → Contracts Manager briefing → new contract receipt → loading cycle",
+    ],
+    policies: [
+      "ORN contracting loading standards and accuracy policy",
+      "Contract document retention and filing policy",
+      "Rate loading verification and sign-off policy",
+      "Supplier data protection and confidentiality policy",
+    ],
+    meetings: [
+      "Weekly UK DMO team catch-up (attendee)",
+      "Bi-weekly loading status call with India loading team (organiser)",
+      "Monthly contract review with Ken Newton (attendee)",
+      "Quarterly supplier rate review support",
+    ],
+    color: "#2BAD4E",
+  },
+
   jay: { role:"Chief Commercial Officer", dept:"ORN UK · ORN Holdings / TripFactory", reports:"Reports to: Raj Kumar (Global CEO)",
     overview:"Ajay Kawa is the CCO of ORN Holdings and Global Product Owner for TripFactory. Based at 17 Hanover Square, London, he holds full commercial authority across all product verticals — GIT, MICE/Groups and FIT — and is the sole contract sign-off authority for ORN UK.",
     sections:[
@@ -3632,7 +3768,7 @@ const comm_officeData = {
   },
   ukeurope: {
     office: "Destination Management Office",
-    location: "UK & Europe · Worldwide Contracting",
+    location: "UK & Europe · Commercial & Operations GIT",
     color: "#1A73E8",
     role: "Contracts Managers — Ken Newton & Manish Suchde",
     name: "Ken Newton · Manish Suchde",
